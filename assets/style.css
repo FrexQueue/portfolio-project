@@ -65,6 +65,91 @@ a:focus-visible {
   outline-offset: 3px;
 }
 
+img[role="button"] {
+  cursor: zoom-in;
+}
+
+img[role="button"]:focus-visible,
+.certificate-card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.image-lightbox {
+  width: min(92vw, 76rem);
+  max-width: none;
+  max-height: 92dvh;
+  border: 1px solid currentColor;
+  padding: 1rem;
+  background: Canvas;
+  color: CanvasText;
+}
+
+.image-lightbox::backdrop {
+  background: rgb(0 0 0 / 72%);
+  backdrop-filter: blur(6px);
+}
+
+.lightbox-content {
+  display: grid;
+  max-height: calc(92dvh - 2rem);
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 0.75rem;
+}
+
+.lightbox-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.lightbox-header h2 {
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+.lightbox-close,
+.lightbox-document-link {
+  border: 1px solid currentColor;
+  padding: 0.45rem 0.75rem;
+  background: Canvas;
+  color: CanvasText;
+  font: inherit;
+}
+
+.lightbox-close {
+  cursor: pointer;
+}
+
+.lightbox-media {
+  display: grid;
+  min-height: 0;
+  place-items: center;
+}
+
+.lightbox-media img {
+  display: block;
+  max-width: 100%;
+  max-height: calc(92dvh - 7rem);
+  object-fit: contain;
+}
+
+.lightbox-media iframe {
+  width: min(80vw, 68rem);
+  height: min(76dvh, 58rem);
+  border: 1px solid currentColor;
+}
+
+.lightbox-message {
+  margin: 0;
+}
+
+.lightbox-document-link {
+  justify-self: start;
+  font-weight: 700;
+}
+
 @view-transition {
   navigation: auto;
 }

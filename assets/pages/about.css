@@ -32,6 +32,36 @@
   border-bottom: 0;
 }
 
+.certificate-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.certificate-card {
+  display: grid;
+  gap: 0.5rem;
+  border: 1px solid currentColor;
+  padding: 0.5rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+}
+
+.certificate-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.certificate-card:hover {
+  outline: 1px solid currentColor;
+  outline-offset: 3px;
+}
+
 @media (max-width: 48rem) {
   .about-layout {
     grid-template-columns: 1fr;
@@ -45,5 +75,11 @@
   .about-section {
     grid-template-columns: 1fr;
     gap: 0.75rem;
+  }
+}
+
+@media (max-width: 34rem) {
+  .certificate-gallery {
+    grid-template-columns: 1fr;
   }
 }

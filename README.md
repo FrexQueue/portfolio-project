@@ -9,6 +9,7 @@ Buka `index.html` di browser. Halaman lain dapat diakses melalui navigasi.
 ## Mengisi konten
 
 - `about.html` berisi data diri, profil, pendidikan, keahlian, pengalaman, prestasi, dan kontak.
+- Galeri sertifikat di `about.html` menyediakan tiga placeholder berurutan. Ganti `href` dengan file sertifikat untuk pratinjau; PDF dibuka di dalam dialog, sementara gambar ditampilkan terfokus. Ganti juga `src` thumbnail dengan gambar sertifikat jika tersedia.
 - `index.html` berisi nama, perkenalan, ringkasan, serta timeline SMP dan SMK. Salin ringkasan dari bagian About ke Beranda setelah mengisinya.
 - `projects.html` berisi tiga kartu. Ganti nama, deskripsi, dan alamat gambar pada setiap kartu.
 - `projects/proyek-1.html` sampai `projects/proyek-3.html` berisi detail masing-masing proyek. Perbarui juga gambar detail jika diperlukan.
@@ -17,6 +18,7 @@ Buka `index.html` di browser. Halaman lain dapat diakses melalui navigasi.
 - `assets/favicon.svg` berisi ikon huruf P berlatar putih.
 - Logo di sisi kiri navigasi memakai ikon dari `assets/favicon.svg` dan nama Portofolio.
 - `assets/style.css` mengatur tata letak sederhana dan seimbang. `assets/main.js` menambahkan navigasi kembali ke atas secara halus jika pengaturan gerakan pengguna mengizinkan.
+- Gambar yang berdiri sendiri dapat diklik atau difokuskan dengan keyboard untuk dibuka dalam dialog. Klik area gelap atau tombol Tutup untuk menutupnya.
 
 Untuk menambah proyek, salin satu kartu dan satu halaman detail, lalu sesuaikan nama file serta tautannya.
 
