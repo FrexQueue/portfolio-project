@@ -1,0 +1,49 @@
+.about-layout {
+  display: grid;
+  grid-template-columns: minmax(12rem, 0.85fr) minmax(0, 1.65fr);
+  gap: 1.5rem 2rem;
+  align-items: start;
+}
+
+.about-photo {
+  display: grid;
+  position: sticky;
+  top: 1.5rem;
+  align-self: start;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  place-items: center;
+  border: 1px solid currentColor;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.about-section {
+  margin-bottom: 0;
+  border-bottom: 1px solid currentColor;
+  padding: 1.75rem 0;
+}
+
+.about-section > h2 {
+  margin: 0;
+}
+
+.about-section:last-child {
+  border-bottom: 0;
+}
+
+@media (max-width: 48rem) {
+  .about-layout {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .about-photo {
+    position: static;
+  }
+
+  .about-section {
+    grid-template-columns: 1fr;
+    gap: 0.75rem;
+  }
+}
