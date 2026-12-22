@@ -6,16 +6,14 @@
 }
 
 .about-photo {
-  display: grid;
+  display: block;
   position: sticky;
   top: 1.5rem;
   align-self: start;
   width: 100%;
   aspect-ratio: 3 / 4;
-  place-items: center;
   border: 1px solid currentColor;
-  font-size: 1.1rem;
-  font-weight: 700;
+  object-fit: cover;
 }
 
 .about-section {
