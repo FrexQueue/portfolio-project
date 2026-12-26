@@ -9,7 +9,6 @@
   display: block;
   width: 100%;
   height: auto;
-  border: 1px solid currentColor;
 }
 
 .project-detail-content > :last-child {
@@ -18,10 +17,14 @@
 
 .project-detail-content section {
   margin-bottom: 2rem;
+  border-bottom: 1px solid currentColor;
+  padding-bottom: 2rem;
 }
 
 .project-detail-content section:last-child {
+  border-bottom: 0;
   margin-bottom: 0;
+  padding-bottom: 0;
 }
 
 @media (max-width: 48rem) {

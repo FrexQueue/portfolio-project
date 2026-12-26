@@ -12,7 +12,6 @@
   align-self: start;
   width: 100%;
   aspect-ratio: 3 / 4;
-  border: 1px solid currentColor;
   object-fit: cover;
 }
 
@@ -22,12 +21,12 @@
   padding: 1.75rem 0;
 }
 
-.about-section > h2 {
-  margin: 0;
-}
-
 .about-section:last-child {
   border-bottom: 0;
+}
+
+.about-section > h2 {
+  margin: 0;
 }
 
 .skill-grid {
@@ -82,11 +81,6 @@
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
-}
-
-.certificate-card:hover {
-  outline: 1px solid currentColor;
-  outline-offset: 3px;
 }
 
 @media (max-width: 48rem) {
