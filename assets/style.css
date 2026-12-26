@@ -55,8 +55,6 @@ p {
   align-items: center;
   gap: 0.6rem;
   font-size: 1.05rem;
-  font-weight: 700;
-  text-decoration: none;
 }
 
 .site-brand img {
@@ -76,10 +74,6 @@ p {
 .navigation-links a {
   display: inline-block;
   padding: 0.4rem 0.75rem;
-}
-
-.navigation-links [aria-current="page"] {
-  font-weight: 700;
 }
 
 .button-link {
@@ -121,7 +115,6 @@ p {
 .page-section > h1 {
   margin-bottom: 2rem;
   padding-bottom: 1rem;
-  text-align: center;
 }
 
 dl {
@@ -129,10 +122,6 @@ dl {
   grid-template-columns: minmax(7rem, 0.4fr) 1fr;
   gap: 0.4rem 1rem;
   margin: 0;
-}
-
-dt {
-  font-weight: 700;
 }
 
 dd {
@@ -150,12 +139,6 @@ dd {
   max-height: 92dvh;
   border: 1px solid currentColor;
   padding: 1rem;
-  background: Canvas;
-  color: CanvasText;
-}
-
-.certificate-lightbox::backdrop {
-  background: rgb(0 0 0 / 70%);
 }
 
 .certificate-lightbox-content {
@@ -180,10 +163,6 @@ dd {
 .certificate-lightbox-close {
   border: 1px solid currentColor;
   padding: 0.45rem 0.75rem;
-  background: Canvas;
-  color: CanvasText;
-  font: inherit;
-  cursor: pointer;
 }
 
 .certificate-lightbox-media {
@@ -211,13 +190,11 @@ dd {
 .footer-eyebrow {
   margin-bottom: 0.5rem;
   font-size: 0.85rem;
-  font-weight: 700;
 }
 
 .footer-title {
   margin-bottom: 0.5rem;
   font-size: 1.2rem;
-  font-weight: 700;
 }
 
 .footer-links {
@@ -263,7 +240,7 @@ dd {
   }
 
   .navigation-links {
-    justify-content: center;
+    justify-content: flex-start;
   }
 
   .balanced-section {
@@ -287,7 +264,6 @@ dd {
 
   .navigation-links a {
     flex: 1;
-    text-align: center;
   }
 
   .footer-links {
